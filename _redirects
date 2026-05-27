@@ -1,0 +1,10 @@
+# Cloudflare Pages redirects — todas las rutas devuelven index.html (SPA)
+# Los routes /payment-success, /payment-cancel, /payment-failure, /payment-pending
+# se manejan dentro de index.html (detección por window.location.pathname).
+/payment-success    /index.html   200
+/payment-cancel     /index.html   200
+/payment-failure    /index.html   200
+/payment-pending    /index.html   200
+
+# Fallback SPA — cualquier otra ruta también va a index.html
+/*    /index.html   200
